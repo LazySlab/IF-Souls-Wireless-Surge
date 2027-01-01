@@ -1,0 +1,5 @@
+- The surge's screen has a button that shows its range as a box in the world. Only you see it.
+- The range is now measured along each axis instead of in a straight line, so it is a cube: 32 blocks in every direction by default. Existing bindings are not affected.
+- Fixed: Soul Surges could be duplicated by breaking a wireless surge while another player had its screen open.
+- Fixed: ctrl-right-click with the Soul Linker now respects land protection, like a normal right-click.
+- 1.21.1: works with NeoForge 21.1.50 and newer.
